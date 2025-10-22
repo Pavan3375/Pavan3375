@@ -1,4 +1,4 @@
-# 💫 About Me:
+# Hey there! 👋😃
 I'm Pavan Kumar! from Bengaluru, India. I'm a Full-Stack Developer📱, passionate about solving real-world problems🌏. I love building scalable web applications, creating software💻 and tools that make technology more accessible, and contributing to the developer community. Do 🌟 my repositories if you find my projects interesting — your star could make someone's day! 🙏<br>I enjoy connecting with people from different backgrounds, so if you want to say hi, I’d be happy to meet you! 😊
 
 
